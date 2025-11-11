@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | AeroSense</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('assets/bg3.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh; /* ensures footer stays below */
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+    }
+
+    header img {
+      width: 80px;
+      height: auto;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00d4ff;
+    }
+
+    /* ---------- Content ---------- */
+    .content {
+      max-width: 1000px;
+      margin: 100px auto;
+      line-height: 1.8;
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+      text-align: justify;
+      flex: 1; /* pushes footer down */
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #00d4ff;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background-color: white;
+      color: black;
+      padding: 5px 0;
+      width: 100%;
+      font-size: 15px;
+      box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      position: relative; /* normal flow */
+    }
+
+    .social-icons img {
+      width: 25px;
+      margin: 0 10px;
+      vertical-align: middle;
+      transition: transform 0.3s;
+    }
+
+    .social-icons img:hover {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ---------- Header ---------- -->
+  <header>
+    <img src="assets/isro_logo.png" alt="ISRO Logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="project.html">AeroSense</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <h2>Project Overview</h2>
+    <p>
+      <strong>AeroSense</strong> is an advanced artificial intelligence–based research project developed under the
+      <strong>Space Applications Centre (SAC)</strong>, <strong>Indian Space Research Organisation (ISRO)</strong>.
+      The project focuses on predicting future ionospheric conditions to enhance the accuracy of satellite communication,
+      navigation, and space weather forecasting.
+      <br><br>
+      Using state-of-the-art <strong>AI and deep learning algorithms</strong>, AeroSense analyzes ionospheric parameters
+      such as Total Electron Content (TEC), ion density, and geomagnetic variations. By studying these complex atmospheric
+      interactions, the system can forecast ionospheric disturbances that impact radio wave propagation and GNSS signals.
+      <br><br>
+      The AeroSense platform integrates data from satellites, ground-based monitoring stations, and space weather archives,
+      delivering real-time insights through interactive visualization dashboards. It serves as a vital step toward developing
+      <strong>AI-driven models for space environment monitoring</strong>, supporting future space missions and communication technologies.
+    </p>
+
+    <h2>Impact</h2>
+    <p>
+      The <strong>AeroSense project</strong>, developed under the <strong>Space Applications Centre (SAC), ISRO</strong>,
+      has a transformative impact on the field of space science and communication technology. By integrating
+      <strong>artificial intelligence and deep learning</strong> with ionospheric data, AeroSense enables accurate prediction
+      of ionospheric disturbances that affect <strong>satellite communication, navigation systems, and space weather forecasting</strong>.
+      <br><br>
+      This innovation enhances <strong>GNSS accuracy</strong>, strengthens <strong>signal stability</strong> during geomagnetic
+      events, and contributes to the <strong>early detection of space weather anomalies</strong>. Beyond operational benefits,
+      AeroSense advances <strong>AI-driven atmospheric modeling</strong> within ISRO, supports <strong>scientific and academic research</strong>,
+      and promotes India’s leadership in <strong>space-based predictive analytics</strong>.
+      <br><br>
+      The project not only bridges the gap between <strong>space technology and real-world applications</strong> but also
+      reinforces the nation’s mission toward <strong>self-reliant and intelligent space systems</strong> for a more connected
+      and resilient future.
+    </p>
+  </div>
+
+  <!-- ---------- Footer ---------- -->
+  <footer>
+    <p>© 2025 Space Applications Centre, ISRO. All Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="https://www.instagram.com" target="_blank"><img src="assets/insta.png" alt="Instagram"></a>
+      <a href="https://www.facebook.com" target="_blank"><img src="assets/facebook.png" alt="Facebook"></a>
+      <a href="mailto:info@sac.isro.gov.in"><img src="assets/gmail.png" alt="Gmail"></a>
+    </div>
+  </footer>
+
+</body>
+</html>

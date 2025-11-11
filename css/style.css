@@ -1,0 +1,155 @@
+/* style.css - Common Styles for AeroSense Website */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #020024 0%, #090979 50%, #00d4ff 100%);
+  color: white;
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+header img {
+  width: 80px;
+  height: auto;
+  /* Replace with your ISRO logo path */
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00d4ff;
+}
+
+/* Homepage */
+.main-content {
+  margin-top: 150px;
+}
+
+.main-content h1 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.main-content p {
+  font-size: 18px;
+  max-width: 800px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.login-btn {
+  background-color: #00d4ff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: white;
+  color: #090979;
+}
+
+/* Footer */
+footer {
+  background-color: white;
+  color: black;
+  padding: 10px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 14px;
+}
+
+.social-icons img {
+  width: 25px;
+  margin: 0 10px;
+  vertical-align: middle;
+  transition: 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+/* Content Pages (About, Project, Contact) */
+.content, .project-content, .contact-content {
+  max-width: 1000px;
+  margin: 120px auto;
+  line-height: 1.8;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+  color: #00d4ff;
+}
+
+p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Login Page */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  width: 320px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.login-box h2 {
+  font-size: 28px;
+  color: #00d4ff;
+  margin-bottom: 25px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  text-align: center;
+}
+
+.forgot-pass {
+  display: block;
+  margin-top: 15px;
+  color: #00d4ff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.forgot-pass:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | AeroSense</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('assets/bg3.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh; /* ensures footer stays below */
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+    }
+
+    header img {
+      width: 80px;
+      height: auto;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00d4ff;
+    }
+
+    /* ---------- Content ---------- */
+    .content {
+      max-width: 1000px;
+      margin: 100px auto;
+      line-height: 1.8;
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+      text-align: justify;
+      flex: 1; /* pushes footer down */
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #00d4ff;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background-color: white;
+      color: black;
+      padding: 5px 0;
+      width: 100%;
+      font-size: 15px;
+      box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      position: relative; /* normal flow */
+    }
+
+    .social-icons img {
+      width: 25px;
+      margin: 0 10px;
+      vertical-align: middle;
+      transition: transform 0.3s;
+    }
+
+    .social-icons img:hover {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ---------- Header ---------- -->
+  <header>
+    <img src="assets/isro_logo.png" alt="ISRO Logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="project.html">AeroSense</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ---------- Main Content ---------- -->
+  <div class="content">
+    <h2>About ISRO</h2>
+    <p>
+      The <strong>Indian Space Research Organisation (ISRO)</strong> is the national space agency of India, operating under the Department of Space, Government of India. Founded in 1969, ISRO’s primary mission is to harness space technology for national development while advancing research in space science and planetary exploration.
+      <br><br>
+      Over the decades, ISRO has gained international recognition for its cost-effective and high-impact missions such as <strong>Chandrayaan (Moon Mission)</strong>, <strong>Mangalyaan (Mars Orbiter Mission)</strong>, and <strong>Aditya-L1 (Solar Mission)</strong>. Its efforts in satellite communication, remote sensing, navigation, meteorology, and space exploration have propelled India into the ranks of leading spacefaring nations.
+      <br><br>
+      Through continuous innovation and collaboration, ISRO ensures that space technology benefits every citizen, driving India’s growth and scientific excellence.
+    </p>
+
+    <h2>About SAC</h2>
+    <p>
+      The <strong>Space Applications Centre (SAC)</strong>, located in Ahmedabad, Gujarat, is one of the premier R&D centers of ISRO. SAC focuses on the design, development, and implementation of space-based applications serving national needs such as communication, meteorology, remote sensing, environmental monitoring, and disaster management.
+      <br><br>
+      The centre plays a vital role in developing advanced payloads for satellites, as well as ground-based systems and AI-driven models that interpret and utilize space data effectively. By integrating <strong>artificial intelligence (AI)</strong> and <strong>data analytics</strong> into mission systems, SAC enables smarter space applications and deeper insights into Earth and atmospheric phenomena.
+      <br><br>
+      SAC’s pioneering initiatives—such as <strong>AeroSense</strong>—strengthen India’s capabilities in <em>space weather prediction, atmospheric modeling, and satellite communication reliability</em>, contributing directly to ISRO’s mission of applying space technology for societal advancement.
+    </p>
+  </div>
+
+  <!-- ---------- Footer ---------- -->
+  <footer>
+    <p>© 2025 Space Applications Centre, ISRO. All Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="https://www.instagram.com" target="_blank"><img src="assets/insta.png" alt="Instagram"></a>
+      <a href="https://www.facebook.com" target="_blank"><img src="assets/facebook.png" alt="Facebook"></a>
+      <a href="mailto:info@sac.isro.gov.in"><img src="assets/gmail.png" alt="Gmail"></a>
+    </div>
+  </footer>
+
+</body>
+</html>
